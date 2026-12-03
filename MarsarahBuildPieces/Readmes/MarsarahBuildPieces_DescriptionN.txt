@@ -1,6 +1,6 @@
 [size=5][b]Marsarah Build Pieces[/b][/size]
 
-[b]Version:[/b] 1.2.1
+[b]Version:[/b] 1.2.2
 [b]Author:[/b] Marsarah
 
 [line]
@@ -233,6 +233,9 @@ Thanks for checking out Marsarah Build Pieces!
 - Blaxxun-bloop - for ServerSync
 
 [size=5][b]📜 Version History[/b][/size]
+
+[size=4][b]v1.2.2[/b][/size]
+- Added Smart Dropbox support for Grausten Chests as item distribution destinations.
 
 [size=4][b]v1.2.1[/b][/size]
 - Updated Stone Pocket Portal destruction to use custom stone fragments instead of wooden pieces.

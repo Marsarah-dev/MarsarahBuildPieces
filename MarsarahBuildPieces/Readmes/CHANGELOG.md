@@ -1,5 +1,9 @@
 ## <strong> 📜 Version History </strong>
 
+v1.2.2
+- **Smart Dropbox:**
+  - Added support for Grausten Chests as item distribution destinations.
+
 v1.2.1
 - **Stone Pocket Portal:**
   - Updated destruction to use custom stone fragments instead of wooden portal fragments.

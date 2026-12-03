@@ -34,6 +34,7 @@ namespace MarsarahBuildPieces.Patches.BuildPieces
 			"piece_chest_wood".GetStableHashCode(),
 			"piece_chest".GetStableHashCode(),
 			"piece_chest_blackmetal".GetStableHashCode(),
+			"piece_chest_grausten".GetStableHashCode(),
 			"piece_chest_barrel".GetStableHashCode()
 		};
 

@@ -480,6 +480,45 @@ namespace MarsarahBuildPieces.Patches.BuildPieces
 			return container.GetComponent<ZNetView>();
 		}
 
+		private static bool IsSupportedStorage(ZDO destination)
+		{
+			if (destination == null || ZNetScene.instance == null)
+				return false;
+
+			int prefabHash = destination.GetPrefab();
+
+			if (ExcludedStoragePrefabs.Contains(prefabHash))
+				return false;
+
+			GameObject prefab = ZNetScene.instance.GetPrefab(prefabHash);
+
+			if (prefab == null)
+				return false;
+
+			Container container = prefab.GetComponent<Container>();
+
+			if (container == null || container.m_autoDestroyEmpty)
+				return false;
+
+			if (container.m_privacy != Container.PrivacySetting.Public)
+				return false;
+
+			if (prefab.GetComponent<Piece>() == null)
+				return false;
+
+			if (destination.GetLong(ZDOVars.s_creator) == 0L)
+				return false;
+
+			if (container.m_wagon != null ||
+				prefab.GetComponentInChildren<Vagon>(true) != null ||
+				prefab.GetComponentInChildren<Ship>(true) != null ||
+				prefab.GetComponentInChildren<Incinerator>(true) != null ||
+				prefab.GetComponentInChildren<TombStone>(true) != null)
+				return false;
+
+			return true;
+		}
+
 		private static List<ZDO> FindDestinationCandidates(ZDO source)
 		{
 			List<ZDO> result = new List<ZDO>();
@@ -504,17 +543,10 @@ namespace MarsarahBuildPieces.Patches.BuildPieces
 				if (candidate == null || candidate.m_uid == source.m_uid)
 					continue;
 
-				//if (!SupportedStoragePrefabs.Contains(candidate.GetPrefab()))
-				//	continue;
-
 				Vector3 offset = candidate.GetPosition() - sourcePosition;
 
 				if (offset.sqrMagnitude > radiusSquared)
 					continue;
-
-				//GameObject prefab = ZNetScene.instance.GetPrefab(candidate.GetPrefab());
-				//if (prefab == null || prefab.GetComponent<Container>() == null)
-				//	continue;
 
 				if (!IsSupportedStorage(candidate))
 					continue;
@@ -862,9 +894,6 @@ namespace MarsarahBuildPieces.Patches.BuildPieces
 			if (source.GetPrefab() != SmartDropboxPrefabHash)
 				return;
 
-			//if (!SupportedStoragePrefabs.Contains(destination.GetPrefab()))
-			//	return;
-
 			if (!IsSupportedStorage(destination))
 				return;
 
@@ -930,9 +959,6 @@ namespace MarsarahBuildPieces.Patches.BuildPieces
 
 			if (source.GetPrefab() != SmartDropboxPrefabHash)
 				return;
-
-			//if (!SupportedStoragePrefabs.Contains(destination.GetPrefab()))
-			//	return;
 
 			if (!IsSupportedStorage(destination))
 				return;
@@ -1394,45 +1420,6 @@ namespace MarsarahBuildPieces.Patches.BuildPieces
 				return;
 
 			activeDropboxes.Remove(dropbox);
-		}
-
-		private static bool IsSupportedStorage(ZDO destination)
-		{
-			if (destination == null || ZNetScene.instance == null)
-				return false;
-
-			int prefabHash = destination.GetPrefab();
-
-			if (ExcludedStoragePrefabs.Contains(prefabHash))
-				return false;
-
-			GameObject prefab = ZNetScene.instance.GetPrefab(prefabHash);
-
-			if (prefab == null)
-				return false;
-
-			Container container = prefab.GetComponent<Container>();
-
-			if (container == null || container.m_autoDestroyEmpty)
-				return false;
-
-			if (container.m_privacy != Container.PrivacySetting.Public)
-				return false;
-
-			if (prefab.GetComponent<Piece>() == null)
-				return false;
-
-			if (destination.GetLong(ZDOVars.s_creator) == 0L)
-				return false;
-
-			if (container.m_wagon != null ||
-				prefab.GetComponentInChildren<Vagon>(true) != null ||
-				prefab.GetComponentInChildren<Ship>(true) != null ||
-				prefab.GetComponentInChildren<Incinerator>(true) != null ||
-				prefab.GetComponentInChildren<TombStone>(true) != null)
-				return false;
-
-			return true;
 		}
 	}
 

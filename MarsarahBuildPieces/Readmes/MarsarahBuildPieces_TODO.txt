@@ -17,7 +17,9 @@ C. New additions
 D. In Progress
 -----------------------
 * Smart Dropbox
-  - Allows custom chests to be included in the search and distribution criteria.
+  - Replaced the supported storage whitelist with dynamic storage validation and a prefab blacklist.
+  - Added compatibility with custom modded chests and future standard storage pieces.
+  - Preserved exclusions for private storage, carts, ships, obliterators, tombstones, naturally generated containers and other Smart Dropboxes.
 
 ============================================================
 TO IMPLEMENT/TEST

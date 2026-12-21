@@ -10,16 +10,14 @@ A. Fixes
 
 B. Updates
 -----------------------
+* Smart Dropbox
+  - Added compatibility with custom chests introduced by other mods.
 
 C. New additions
 -----------------------
 
 D. In Progress
 -----------------------
-* Smart Dropbox
-  - Replaced the supported storage whitelist with dynamic storage validation and a prefab blacklist.
-  - Added compatibility with custom modded chests and future standard storage pieces.
-  - Preserved exclusions for private storage, carts, ships, obliterators, tombstones, naturally generated containers and other Smart Dropboxes.
 
 ============================================================
 TO IMPLEMENT/TEST

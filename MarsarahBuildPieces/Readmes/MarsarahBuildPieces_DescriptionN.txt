@@ -1,6 +1,6 @@
 [size=5][b]Marsarah Build Pieces[/b][/size]
 
-[b]Version:[/b] 1.2.2
+[b]Version:[/b] 1.2.3
 [b]Author:[/b] Marsarah
 
 [line]
@@ -233,6 +233,10 @@ Thanks for checking out Marsarah Build Pieces!
 - Blaxxun-bloop - for ServerSync
 
 [size=5][b]📜 Version History[/b][/size]
+
+[size=4][b]v1.2.3[/b][/size]
+- Added Smart Dropbox support for custom chests introduced by other mods.
+- Expanded storage compatibility while keeping private chests, wardrobes, carts, ships, obliterators, tombstones, naturally generated containers and other Smart Dropboxes excluded.
 
 [size=4][b]v1.2.2[/b][/size]
 - Added Smart Dropbox support for Grausten Chests as item distribution destinations.

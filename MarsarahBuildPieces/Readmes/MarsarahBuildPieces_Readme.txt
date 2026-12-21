@@ -1,4 +1,4 @@
-Marsarah Build Pieces v1.2.2
+Marsarah Build Pieces v1.2.3
 ================================================================
 Marsarah Build Pieces is a standalone collection of custom buildable pieces for Valheim, focused mainly on functional pieces, portals and light sources rather than large sets of architectural walls and floors.
 
@@ -117,6 +117,10 @@ Nearby supported storage is checked from nearest to farthest.
 Only containers already containing a deposited item type are eligible for that item.
 Items that cannot be transferred remain inside the Smart Dropbox.
 Ward/access restrictions are respected.
+
+► Supported Storage:
+Supports standard player-built storage, including compatible custom chests introduced by other mods.
+Private chests, wardrobes, carts, ships, obliterators, tombstones, naturally generated containers and other Smart Dropboxes are excluded from automatic distribution.
 
 ► Multiplayer:
 Smart Dropbox supports local worlds, multiplayer and dedicated servers.
@@ -542,6 +546,11 @@ Blaxxun-bloop - ServerSync
 
 VERSION HISTORY
 ================================================================
+
+v1.2.3
+- Smart Dropbox:
+  - Added support for custom chests introduced by other mods as item distribution destinations.
+  - Expanded storage compatibility while keeping private chests, wardrobes, carts, ships, obliterators, tombstones, naturally generated containers and other Smart Dropboxes excluded.
 
 v1.2.2
 - Smart Dropbox:

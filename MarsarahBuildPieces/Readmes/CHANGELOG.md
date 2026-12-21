@@ -1,5 +1,10 @@
 ## <strong> 📜 Version History </strong>
 
+v1.2.3
+- **Smart Dropbox:**
+  - Added support for custom chests introduced by other mods as item distribution destinations.
+  - Expanded storage compatibility while keeping private chests, wardrobes, carts, ships, obliterators, tombstones, naturally generated containers and other Smart Dropboxes excluded.
+
 v1.2.2
 - **Smart Dropbox:**
   - Added support for Grausten Chests as item distribution destinations.

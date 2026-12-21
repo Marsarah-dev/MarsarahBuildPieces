@@ -10,15 +10,14 @@ A. Fixes
 
 B. Updates
 -----------------------
-* Smart Dropbox
-  - Added support for Grausten Chests as item distribution destinations.
 
 C. New additions
 -----------------------
 
 D. In Progress
 -----------------------
-
+* Smart Dropbox
+  - Allows custom chests to be included in the search and distribution criteria.
 
 ============================================================
 TO IMPLEMENT/TEST

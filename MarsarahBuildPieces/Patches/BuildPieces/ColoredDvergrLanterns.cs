@@ -7,7 +7,7 @@ namespace MarsarahBuildPieces.Patches.BuildPieces
 {
 	internal static class ColoredDvergrLanterns
 	{
-		private static readonly LogManager log = new LogManager("Colored Dverger Lanterns", LogManager.LogLevel.Warning);
+		private static readonly LogManager log = new LogManager("Colored Dvergr Lanterns", LogManager.LogLevel.Warning);
 
 		private static bool initialized = false;
 		private static GameObject DvergrLanternPrefabBlue;
